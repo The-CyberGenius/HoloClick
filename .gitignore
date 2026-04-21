@@ -1,0 +1,21 @@
+# Environments
+venv/
+env/
+.env
+.venv/
+
+# PyInstaller build and export outputs
+build/
+dist/
+export/
+*.spec
+
+# macOS specific
+.DS_Store
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
